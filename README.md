@@ -1,1 +1,1 @@
-# Repositoru untuk Praktikum Bioinformatics
+# Repository untuk Praktikum Bioinformatics
